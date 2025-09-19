@@ -1,0 +1,10 @@
+[package]
+name = "rust_lambda_example"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+lambda_runtime = "0.11"
+tokio = { version = "1.0", features = ["macros"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"

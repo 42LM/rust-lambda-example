@@ -1,0 +1,9 @@
+services:
+  lambda-test:
+    build: 
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "9000:8080"
+    environment:
+      - _LAMBDA_SERVER_PORT=8080
